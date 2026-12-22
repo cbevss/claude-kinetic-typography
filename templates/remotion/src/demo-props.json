@@ -1,0 +1,60 @@
+{
+  "brand": "TIDEWELL",
+  "headline": "Brewed\novernight",
+  "headlineEnd": 72,
+  "tag": "Cold brew",
+  "captions": {
+    "durationInFrames": 150,
+    "pages": [
+      {
+        "text": "Twelve hours, cold water.",
+        "startFrame": 73,
+        "endFrame": 115,
+        "cps": 17.9,
+        "words": [
+          {
+            "text": "Twelve",
+            "startFrame": 73,
+            "endFrame": 84
+          },
+          {
+            "text": "hours,",
+            "startFrame": 84,
+            "endFrame": 95
+          },
+          {
+            "text": "cold",
+            "startFrame": 95,
+            "endFrame": 102
+          },
+          {
+            "text": "water.",
+            "startFrame": 102,
+            "endFrame": 115
+          }
+        ]
+      },
+      {
+        "text": "Nothing rushed.",
+        "startFrame": 117,
+        "endFrame": 150,
+        "cps": 13.6,
+        "words": [
+          {
+            "text": "Nothing",
+            "startFrame": 117,
+            "endFrame": 129
+          },
+          {
+            "text": "rushed.",
+            "startFrame": 129,
+            "endFrame": 150
+          }
+        ]
+      }
+    ]
+  },
+  "accent": "#c2491d",
+  "ink": "#14213d",
+  "paper": "#f4efe6"
+}

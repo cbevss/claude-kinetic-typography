@@ -1,0 +1,8 @@
+{
+  "fps": 30,
+  "rule": "ad",
+  "supers": [
+    {"id": "headline", "text": "Brewed overnight", "in": 0.0, "out": 2.4, "in_anim": 0.52, "out_anim": 0.2},
+    {"id": "endline", "text": "Tidewell cold brew", "in": 2.4, "out": 5.0, "in_anim": 1.0, "exclude": ["Tidewell"]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "easing": {
+    "enter": [0.16, 1, 0.3, 1],
+    "exit": [0.7, 0, 0.84, 0]
+  },
+  "maxStaggeredSeconds": 0.7,
+  "entrances": {
+    "rise":   {"split": "word",     "seconds": 0.45, "stagger": 0.07,  "from": {"y": 1.35}, "mask": true},
+    "fade":   {"split": "word",     "seconds": 0.3,  "stagger": 0.05,  "from": {"opacity": 0}},
+    "drift":  {"split": "line",     "seconds": 0.55, "stagger": 0.12,  "from": {"opacity": 0, "y": 0.35}},
+    "pop":    {"split": "word",     "seconds": 0.35, "stagger": 0.09,  "from": {"opacity": 0, "scale": 0.82}},
+    "focus":  {"split": "word",     "seconds": 0.4,  "stagger": 0.06,  "from": {"opacity": 0, "blur": 0.18}},
+    "type":   {"split": "grapheme", "seconds": 0.001, "stagger": 0.033, "from": {"opacity": 0}}
+  },
+  "exit": {"seconds": 0.2, "to": {"opacity": 0, "y": -0.25}}
+}

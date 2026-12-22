@@ -1,0 +1,10 @@
+{
+  "words": [
+    {"word": "Twelve", "start": 2.50, "end": 2.86},
+    {"word": "hours,", "start": 2.86, "end": 3.18},
+    {"word": "cold", "start": 3.22, "end": 3.48},
+    {"word": "water.", "start": 3.48, "end": 3.90},
+    {"word": "Nothing", "start": 3.98, "end": 4.36},
+    {"word": "rushed.", "start": 4.36, "end": 4.80}
+  ]
+}

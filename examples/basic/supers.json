@@ -1,0 +1,8 @@
+{
+  "fps": 25,
+  "rule": "bcap",
+  "supers": [
+    {"id": "offer", "text": "Half price for your first month", "in": 1.0, "out": 4.6, "in_anim": 0.3, "out_anim": 0.2},
+    {"id": "terms", "text": "New members only. Then £14 a month. Cancel any time.", "in": 8.0, "out": 11.0, "in_anim": 0.2}
+  ]
+}
